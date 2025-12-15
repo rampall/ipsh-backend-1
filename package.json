@@ -1,0 +1,24 @@
+{
+  "name": "ipsh-backend",
+  "version": "1.0.0",
+  "description": "Simple reverse proxy routing IPFS requests to IPFS gateway and other requests to Bee API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "bare index.js",
+    "dev": "IPFS_GATEWAY_URL=http://127.0.0.1:8080 BEE_API_ENDPOINT=http://localhost:1633 bare index.js"
+  },
+  "keywords": [
+    "proxy",
+    "ipfs",
+    "swarm",
+    "bee",
+    "reverse-proxy"
+  ],
+  "dependencies": {
+    "bare-http1": "^4.0.2",
+    "bare-process": "^4.2.2",
+    "corestore": "^7.7.0",
+    "hyperdrive": "^13.0.2"
+  }
+}
